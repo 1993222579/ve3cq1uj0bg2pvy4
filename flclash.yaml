@@ -1,0 +1,193 @@
+# FlClash 长期版：30号主力+备用（静态）+ 公共亚洲/精选池每6小时自动更新；未合并个人订阅
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+keep-alive-interval: 30
+find-process-mode: 'off'
+profile:
+  store-selected: true
+  store-fake-ip: true
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - +.lan
+  - +.local
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ⚡ 自动选择
+  - ♻️ 故障转移
+  - 🌏 公共亚洲池
+  - ✨ 公共精选池
+  - 高速主力-30 (vless reality)
+  - 高速备用-28 (vless reality)
+  - 高速备用-11 (vless reality)
+  - DIRECT
+- name: ⚡ 自动选择
+  type: url-test
+  proxies: &id001
+  - 高速主力-30 (vless reality)
+  - 高速备用-28 (vless reality)
+  - 高速备用-11 (vless reality)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🌏 公共亚洲池
+  type: url-test
+  use:
+  - radar-asia
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+  timeout: 8000
+  tolerance: 100
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: ✨ 公共精选池
+  type: url-test
+  use:
+  - jiedian
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+  timeout: 8000
+  tolerance: 100
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: ♻️ 故障转移
+  type: fallback
+  proxies: *id001
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 8000
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🤖 AI服务
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - 高速主力-30 (vless reality)
+  - 高速备用-28 (vless reality)
+  - 高速备用-11 (vless reality)
+- name: 🎬 流媒体
+  type: select
+  proxies:
+  - ⚡ 自动选择
+  - 🚀 节点选择
+  - 高速主力-30 (vless reality)
+  - 高速备用-28 (vless reality)
+  - 高速备用-11 (vless reality)
+- name: 🇨🇳 国内直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+  - 🚀 节点选择
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - DIRECT
+  - ⚡ 自动选择
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- DOMAIN-SUFFIX,cn,DIRECT
+- MATCH,🚀 节点选择
+proxies:
+- type: vless
+  name: 高速主力-30 (vless reality)
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 高速备用-28 (vless reality)
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  sni: 55661dt.nl9.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- type: vless
+  name: 高速备用-11 (vless reality)
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  sni: 8d3887t.nl25.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+proxy-providers:
+  radar-asia:
+    type: http
+    url: https://radarhub.top/clash.yaml
+    interval: 21600
+    path: ./providers/radar-asia.yaml
+    filter: (?i)Hong Kong|Japan|Singapore|Taiwan|South Korea
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 600
+      timeout: 8000
+      lazy: true
+  jiedian:
+    type: http
+    url: https://jiedianshouce.com/free-nodes/latest.yaml
+    interval: 21600
+    path: ./providers/jiedian.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 600
+      timeout: 8000
+      lazy: true
