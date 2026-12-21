@@ -32,50 +32,26 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
-  - 🌏 亚洲优先
+  - 新28 🇳🇱荷兰 Reality
   - ♻️ 故障转移
+  - 🌏 亚洲优先
+  - 📋 全部新节点
   - 🌐 公共亚洲池
   - ✨ 公共精选池
   - 🚀 HY2测试
-  - 旧备用-28 (vless reality)
   - 旧备用-11 (vless reality)
+  - 旧备用-28 (vless reality)
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
-  proxies:
-  - 新01 🇯🇵日本 Reality
-  - 新02 🇯🇵日本 Reality
-  - 新03 🇰🇷韩国 Reality
-  - 新04 🇸🇬新加坡 Reality
-  - 新05 🇸🇬新加坡 Reality
-  - 新06 🇯🇵日本 WS
-  - 新07 🇯🇵日本 WS
-  - 新08 🇯🇵日本 WS
-  - 新09 🇯🇵日本 WS
-  - 新10 🇯🇵日本 WS
-  - 新11 🇯🇵日本 WS
-  - 新12 🇯🇵日本 WS
-  - 新13 🇯🇵日本 WS
-  - 新14 🇯🇵日本 WS
-  - 新15 🇯🇵日本 WS
-  - 新16 🇯🇵日本 WS
-  - 新17 🇭🇰香港 Trojan
-  - 新18 🇯🇵日本 Trojan
-  - 新19 🇸🇬新加坡 Trojan
-  - 新20 🇩🇪德国 Reality
-  - 新21 🇩🇪德国 Reality
-  - 新22 🇩🇪德国 Reality
-  - 新23 🇩🇪德国 Reality
-  - 新24 🇩🇪德国 Reality
+  proxies: &id001
+  - 新28 🇳🇱荷兰 Reality
   - 新25 🇳🇱荷兰 Reality
   - 新26 🇳🇱荷兰 Reality
   - 新27 🇳🇱荷兰 Reality
-  - 新28 🇳🇱荷兰 Reality
   - 新29 🇳🇱荷兰 Reality
-  - 新30 🇦🇺澳大利亚 Trojan
-  - 新31 🇦🇺澳大利亚 Trojan
-  - 新32 🇺🇸美国 Reality
-  - 新33 🌐其他 WS
+  - 旧备用-11 (vless reality)
+  - 旧备用-28 (vless reality)
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
@@ -112,8 +88,8 @@ proxy-groups:
   lazy: true
   max-failed-times: 3
   empty-fallback: REJECT
-- name: ♻️ 故障转移
-  type: fallback
+- name: 📋 全部新节点
+  type: url-test
   proxies:
   - 新01 🇯🇵日本 Reality
   - 新02 🇯🇵日本 Reality
@@ -148,8 +124,16 @@ proxy-groups:
   - 新31 🇦🇺澳大利亚 Trojan
   - 新32 🇺🇸美国 Reality
   - 新33 🌐其他 WS
-  - 旧备用-28 (vless reality)
-  - 旧备用-11 (vless reality)
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: ♻️ 故障转移
+  type: fallback
+  proxies: *id001
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
