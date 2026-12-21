@@ -32,8 +32,6 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
-  - 同源30-1 🇳🇱荷兰 Reality
-  - 同源30-2 🇳🇱荷兰 Reality
   - 新28 🇳🇱荷兰 Reality
   - ♻️ 故障转移
   - 🌏 亚洲优先
@@ -42,23 +40,13 @@ proxy-groups:
   - ✨ 公共精选池
   - 🚀 HY2测试
   - 旧备用-11 (vless reality)
-  - 旧备用-28 (vless reality)
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
-  proxies:
-  - 同源30-1 🇳🇱荷兰 Reality
-  - 同源30-2 🇳🇱荷兰 Reality
-  - 同源30-3 🇳🇱荷兰 Reality
-  - 同源30-4 🇳🇱荷兰 Reality
-  - 同源30-5 🇳🇱荷兰 Reality
+  proxies: &id001
   - 新28 🇳🇱荷兰 Reality
-  - 新25 🇳🇱荷兰 Reality
-  - 新26 🇳🇱荷兰 Reality
-  - 新27 🇳🇱荷兰 Reality
-  - 新29 🇳🇱荷兰 Reality
   - 旧备用-11 (vless reality)
-  - 旧备用-28 (vless reality)
+  - 新25 🇳🇱荷兰 Reality
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
@@ -131,6 +119,11 @@ proxy-groups:
   - 新31 🇦🇺澳大利亚 Trojan
   - 新32 🇺🇸美国 Reality
   - 新33 🌐其他 WS
+  - 同源30-1 🇳🇱荷兰 Reality
+  - 同源30-2 🇳🇱荷兰 Reality
+  - 同源30-3 🇳🇱荷兰 Reality
+  - 同源30-4 🇳🇱荷兰 Reality
+  - 同源30-5 🇳🇱荷兰 Reality
   url: http://www.gstatic.com/generate_204
   interval: 600
   timeout: 8000
@@ -140,19 +133,7 @@ proxy-groups:
   empty-fallback: REJECT
 - name: ♻️ 故障转移
   type: fallback
-  proxies:
-  - 同源30-1 🇳🇱荷兰 Reality
-  - 同源30-2 🇳🇱荷兰 Reality
-  - 同源30-3 🇳🇱荷兰 Reality
-  - 同源30-4 🇳🇱荷兰 Reality
-  - 同源30-5 🇳🇱荷兰 Reality
-  - 新28 🇳🇱荷兰 Reality
-  - 新25 🇳🇱荷兰 Reality
-  - 新26 🇳🇱荷兰 Reality
-  - 新27 🇳🇱荷兰 Reality
-  - 新29 🇳🇱荷兰 Reality
-  - 旧备用-11 (vless reality)
-  - 旧备用-28 (vless reality)
+  proxies: *id001
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
