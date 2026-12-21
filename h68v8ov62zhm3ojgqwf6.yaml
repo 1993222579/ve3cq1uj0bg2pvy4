@@ -32,6 +32,8 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
+  - 同源30-1 🇳🇱荷兰 Reality
+  - 同源30-2 🇳🇱荷兰 Reality
   - 新28 🇳🇱荷兰 Reality
   - ♻️ 故障转移
   - 🌏 亚洲优先
@@ -44,7 +46,12 @@ proxy-groups:
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
-  proxies: &id001
+  proxies:
+  - 同源30-1 🇳🇱荷兰 Reality
+  - 同源30-2 🇳🇱荷兰 Reality
+  - 同源30-3 🇳🇱荷兰 Reality
+  - 同源30-4 🇳🇱荷兰 Reality
+  - 同源30-5 🇳🇱荷兰 Reality
   - 新28 🇳🇱荷兰 Reality
   - 新25 🇳🇱荷兰 Reality
   - 新26 🇳🇱荷兰 Reality
@@ -133,7 +140,19 @@ proxy-groups:
   empty-fallback: REJECT
 - name: ♻️ 故障转移
   type: fallback
-  proxies: *id001
+  proxies:
+  - 同源30-1 🇳🇱荷兰 Reality
+  - 同源30-2 🇳🇱荷兰 Reality
+  - 同源30-3 🇳🇱荷兰 Reality
+  - 同源30-4 🇳🇱荷兰 Reality
+  - 同源30-5 🇳🇱荷兰 Reality
+  - 新28 🇳🇱荷兰 Reality
+  - 新25 🇳🇱荷兰 Reality
+  - 新26 🇳🇱荷兰 Reality
+  - 新27 🇳🇱荷兰 Reality
+  - 新29 🇳🇱荷兰 Reality
+  - 旧备用-11 (vless reality)
+  - 旧备用-28 (vless reality)
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
@@ -218,6 +237,76 @@ rules:
 - DOMAIN-SUFFIX,cn,DIRECT
 - MATCH,🚀 节点选择
 proxies:
+- type: vless
+  name: 同源30-1 🇳🇱荷兰 Reality
+  server: 79.182.70.232
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 同源30-2 🇳🇱荷兰 Reality
+  server: 201.8.64.254
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 同源30-3 🇳🇱荷兰 Reality
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 同源30-4 🇳🇱荷兰 Reality
+  server: 195.206.235.232
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 同源30-5 🇳🇱荷兰 Reality
+  server: 79.182.70.220
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
 - name: 新01 🇯🇵日本 Reality
   type: vless
   server: 158.101.151.157
