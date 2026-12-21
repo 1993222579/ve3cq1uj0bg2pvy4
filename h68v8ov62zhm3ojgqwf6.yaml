@@ -33,6 +33,7 @@ proxy-groups:
   proxies:
   - ⚡ 自动选择
   - 新28 🇳🇱荷兰 Reality
+  - 🚀 高速新测
   - 🔍 类30测试
   - ♻️ 故障转移
   - 🌏 亚洲优先
@@ -51,6 +52,56 @@ proxy-groups:
   - 新25 🇳🇱荷兰 Reality
   url: http://www.gstatic.com/generate_204
   interval: 300
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🚀 高速新测
+  type: url-test
+  proxies:
+  - 高01 🇹🇼 台湾2 AnyTLS
+  - 高02 🇹🇼 台湾3 AnyTLS
+  - 高03 🇹🇼 台湾 AnyTLS
+  - 高04 新加坡 001 Trojan
+  - 高05 日本 002 Trojan
+  - 高06 日本 003 Trojan
+  - 高07 日本 004 Trojan
+  - 高08 日本 005 Trojan
+  - 高09 日本 010 Trojan
+  - 高10 日本 011 Trojan
+  - 高11 日本 012 Trojan
+  - 高12 日本 013 Trojan
+  - 高13 日本 014 Trojan
+  - 高14 日本 001 WS
+  - 高15 新加坡 002 WS
+  - 高16 新加坡 003 WS
+  - 高17 日本 006 WS
+  - 高18 日本 009 WS
+  - 高19 韩国 001 WS
+  - 高20 日本 030 WS
+  - 高21 日本 035 WS
+  - 高22 日本 036 WS
+  - 高23 日本 037 WS
+  - 高24 日本 038 WS
+  - 高25 日本 039 WS
+  - 高26 日本 040 WS
+  - 高27 日本 045 WS
+  - 高28 波兰 001 WS
+  - 高29 德国 002 WS
+  - 高30 荷兰 009 WS
+  - 高31 法国 002 WS
+  - 高32 法国 003 WS
+  - 高33 瑞士 005 WS
+  - 高34 法国 004 WS
+  - 高35 荷兰 020 WS
+  - 高36 荷兰 021 WS
+  - 高37 德国 024 WS
+  - 高38 瑞典 004 WS
+  - 高39 瑞典 005 WS
+  - 高40 荷兰 026 WS
+  url: http://www.gstatic.com/generate_204
+  interval: 600
   timeout: 8000
   tolerance: 50
   lazy: true
@@ -1770,6 +1821,602 @@ proxies:
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
     short-id: 984f
+- client-fingerprint: chrome
+  name: 高01 🇹🇼 台湾2 AnyTLS
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 高02 🇹🇼 台湾3 AnyTLS
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 高03 🇹🇼 台湾 AnyTLS
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: 高04 新加坡 001 Trojan
+  type: trojan
+  network: ws
+  server: 103.25.202.114
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: 高05 日本 002 Trojan
+  type: trojan
+  network: ws
+  server: 172.104.120.92
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: hhcm.hhxaf.cc.cd
+  skip-cert-verify: false
+  sni: hhcm.hhxaf.cc.cd
+  allowInsecure: '0'
+  fp: chrome
+  security: tls
+  ech: cloudflare-ech.com+https://dns.alidns.com/dns-query
+  insecure: '0'
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: 高06 日本 003 Trojan
+  type: trojan
+  network: ws
+  server: 172.104.86.229
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: tjsp.hhxaf.cc.cd
+  skip-cert-verify: false
+  sni: tjsp.hhxaf.cc.cd
+  allowInsecure: '0'
+  fp: chrome
+  security: tls
+  ech: cloudflare-ech.com+https://dns.alidns.com/dns-query
+  insecure: '0'
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: 高07 日本 004 Trojan
+  type: trojan
+  network: tcp
+  server: 103.125.216.18
+  port: 443
+  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
+  skip-cert-verify: false
+- name: 高08 日本 005 Trojan
+  type: trojan
+  network: tcp
+  server: 103.125.216.68
+  port: 443
+  password: T9qoEuuxUEa9Dk3KxnTWrs6J8ilng9sCIf
+  skip-cert-verify: false
+- name: 高09 日本 010 Trojan
+  type: trojan
+  network: ws
+  server: 45.76.169.250
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: 高10 日本 011 Trojan
+  type: trojan
+  network: ws
+  server: 80.66.196.231
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: 高11 日本 012 Trojan
+  type: trojan
+  network: ws
+  server: 172.104.81.253
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: tjsp.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: tjsp.hhxaf.cc.cd
+    path: /
+- name: 高12 日本 013 Trojan
+  type: trojan
+  network: ws
+  server: 153.121.76.150
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: 高13 日本 014 Trojan
+  type: trojan
+  network: ws
+  server: 160.16.59.9
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  skip-cert-verify: true
+  udp: true
+  sni: hhcm.hhxaf.cc.cd
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
+- name: 高14 日本 001 WS
+  type: vmess
+  network: ws
+  server: 92.38.178.93
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 92.38.178.93
+    path: linkvws
+- name: 高15 新加坡 002 WS
+  type: vless
+  network: ws
+  server: 207.148.119.176
+  port: 8443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 高16 新加坡 003 WS
+  type: vless
+  network: ws
+  server: 207.148.125.245
+  port: 8443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 高17 日本 006 WS
+  type: vless
+  network: ws
+  server: 167.179.82.79
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 高18 日本 009 WS
+  type: vless
+  network: ws
+  server: 202.182.118.182
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 高19 韩国 001 WS
+  type: vless
+  network: ws
+  server: 141.164.42.2
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  servername: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  encryption: none
+  ech-opts:
+    _dns: https://dns.alidns.com/dns-query
+    enable: true
+    query-server-name: cloudflare-ech.com
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 高20 日本 030 WS
+  type: vless
+  network: ws
+  server: 91.193.58.77
+  port: 443
+  uuid: 0ac0a6f0-d3f0-47f1-8de4-ce785e515a5c
+  servername: unnes.ac.id.yxls.eu.cc
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: unnes.ac.id.yxls.eu.cc
+    path: /ca-cl
+- name: 高21 日本 035 WS
+  type: vless
+  network: ws
+  server: 139.162.91.182
+  port: 443
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高22 日本 036 WS
+  type: vless
+  network: ws
+  server: 172.105.197.24
+  port: 443
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高23 日本 037 WS
+  type: vless
+  network: ws
+  server: 45.76.100.165
+  port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高24 日本 038 WS
+  type: vless
+  network: ws
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高25 日本 039 WS
+  type: vless
+  network: ws
+  server: 139.162.91.209
+  port: 443
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高26 日本 040 WS
+  type: vless
+  network: ws
+  server: 139.162.91.235
+  port: 443
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: 高27 日本 045 WS
+  type: vless
+  network: ws
+  server: 151.101.109.223
+  port: 443
+  uuid: c8541f02-4efd-401d-beb7-dc017b12ee94
+  servername: pan1.global.ssl.fastly.net
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: pan1.global.ssl.fastly.net
+    path: /
+- name: 高28 波兰 001 WS
+  type: vmess
+  network: ws
+  server: cg1c07.waimaojd.com
+  port: 443
+  uuid: be8e3136-b874-4085-bd23-ec3699300490
+  servername: cg1c07.waimaojd.com
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: cg1c07.waimaojd.com
+    path: /api/v1/graphql
+- name: 高29 德国 002 WS
+  type: vless
+  network: ws
+  server: python-graysongon.wasmer.app
+  port: 443
+  uuid: 7bd180e8-1142-4387-93f5-03e8d750a896
+  servername: python-graysongon.wasmer.app
+  tls: true
+  udp: true
+  encryption: none
+  xudp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: python-graysongon.wasmer.app
+      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko) Slackware/Chrome/12.0.742.100 Safari/534.30
+    path: /7bd180e8
+- name: 高30 荷兰 009 WS
+  type: vless
+  network: ws
+  server: 45.130.125.229
+  port: 443
+  uuid: c35050ce-01ab-45a9-91b8-54cec637d0a8
+  servername: octopusss5.info
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: octopusss5.info
+    path: /udfyfws
+- name: 高31 法国 002 WS
+  type: vless
+  network: ws
+  server: 62.210.172.147
+  port: 443
+  uuid: 7bd180e8-1142-4387-93f5-03e8d750a896
+  servername: python-graysongon.wasmer.app
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: python-graysongon.wasmer.app
+    path: /7bd180e8
+- name: 高32 法国 003 WS
+  type: vless
+  network: ws
+  server: 149.202.58.99
+  port: 443
+  uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
+  servername: bab-6.site
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  encryption: none
+  ws-opts:
+    headers:
+      Host: bab-6.site
+    path: /vws/
+- name: 高33 瑞士 005 WS
+  type: vless
+  network: ws
+  server: 178.22.26.54
+  port: 443
+  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
+  servername: nbhhh.mrcool.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: nbhhh.mrcool.kdns.fr
+    path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
+- name: 高34 法国 004 WS
+  type: vless
+  network: ws
+  server: sc-thenetherlands1.09vpn.com
+  port: 8443
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  servername: sc-thenetherlands1.09vpn.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  packet-encoding: xudp
+  encryption: none
+  ws-opts:
+    headers:
+      Host: sc-thenetherlands1.09vpn.com
+    path: /vless/
+- name: 高35 荷兰 020 WS
+  type: vless
+  network: ws
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 0931e682-88d2-4eaf-de9e-b9b9768fd178
+  servername: cp.xelzano.ir
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: cp.xelzano.ir
+    path: /
+- name: 高36 荷兰 021 WS
+  type: vless
+  network: ws
+  server: 149.210.243.176
+  port: 443
+  uuid: 0970324b-8c61-4ae7-8c3f-385a6f1e17e4
+  servername: vpn47.cc.cd
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: vpn47.cc.cd
+    path: /
+- name: 高37 德国 024 WS
+  type: vless
+  network: ws
+  server: 194.76.173.6
+  port: 2053
+  uuid: 0970324b-8c61-4ae7-8c3f-385a6f1e17e4
+  servername: vpn47.cc.cd
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: vpn47.cc.cd
+    path: /
+- name: 高38 瑞典 004 WS
+  type: vless
+  network: ws
+  server: 146.75.59.186
+  port: 443
+  uuid: 153900df-5824-4b55-98c4-418c5baea523
+  servername: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
+- name: 高39 瑞典 005 WS
+  type: vless
+  network: ws
+  server: wwww.qarvian.ir
+  port: 443
+  uuid: 153900df-5824-4b55-98c4-418c5baea523
+  servername: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
+- name: 高40 荷兰 026 WS
+  type: vless
+  network: ws
+  server: 185.193.28.212
+  port: 443
+  uuid: 17540a16-a0dd-5694-7e1e-14e281ccc032
+  servername: crm.lotussec.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: crm.lotussec.com
+    path: /
 proxy-providers:
   radar-asia:
     type: http
