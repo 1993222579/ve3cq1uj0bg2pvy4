@@ -1,4 +1,3 @@
-# FlClash 长期版：30号主力+备用（静态）+ 公共亚洲/精选池每6小时自动更新；未合并个人订阅
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -33,19 +32,50 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
+  - 🌏 亚洲优先
   - ♻️ 故障转移
-  - 🌏 公共亚洲池
+  - 🌐 公共亚洲池
   - ✨ 公共精选池
-  - 高速主力-30 (vless reality)
-  - 高速备用-28 (vless reality)
-  - 高速备用-11 (vless reality)
+  - 🚀 HY2测试
+  - 旧备用-28 (vless reality)
+  - 旧备用-11 (vless reality)
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
-  proxies: &id001
-  - 高速主力-30 (vless reality)
-  - 高速备用-28 (vless reality)
-  - 高速备用-11 (vless reality)
+  proxies:
+  - 新01 🇯🇵日本 Reality
+  - 新02 🇯🇵日本 Reality
+  - 新03 🇰🇷韩国 Reality
+  - 新04 🇸🇬新加坡 Reality
+  - 新05 🇸🇬新加坡 Reality
+  - 新06 🇯🇵日本 WS
+  - 新07 🇯🇵日本 WS
+  - 新08 🇯🇵日本 WS
+  - 新09 🇯🇵日本 WS
+  - 新10 🇯🇵日本 WS
+  - 新11 🇯🇵日本 WS
+  - 新12 🇯🇵日本 WS
+  - 新13 🇯🇵日本 WS
+  - 新14 🇯🇵日本 WS
+  - 新15 🇯🇵日本 WS
+  - 新16 🇯🇵日本 WS
+  - 新17 🇭🇰香港 Trojan
+  - 新18 🇯🇵日本 Trojan
+  - 新19 🇸🇬新加坡 Trojan
+  - 新20 🇩🇪德国 Reality
+  - 新21 🇩🇪德国 Reality
+  - 新22 🇩🇪德国 Reality
+  - 新23 🇩🇪德国 Reality
+  - 新24 🇩🇪德国 Reality
+  - 新25 🇳🇱荷兰 Reality
+  - 新26 🇳🇱荷兰 Reality
+  - 新27 🇳🇱荷兰 Reality
+  - 新28 🇳🇱荷兰 Reality
+  - 新29 🇳🇱荷兰 Reality
+  - 新30 🇦🇺澳大利亚 Trojan
+  - 新31 🇦🇺澳大利亚 Trojan
+  - 新32 🇺🇸美国 Reality
+  - 新33 🌐其他 WS
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 8000
@@ -53,10 +83,84 @@ proxy-groups:
   lazy: true
   max-failed-times: 3
   empty-fallback: REJECT
-- name: 🌏 公共亚洲池
+- name: 🌏 亚洲优先
+  type: url-test
+  proxies:
+  - 新01 🇯🇵日本 Reality
+  - 新02 🇯🇵日本 Reality
+  - 新03 🇰🇷韩国 Reality
+  - 新04 🇸🇬新加坡 Reality
+  - 新05 🇸🇬新加坡 Reality
+  - 新06 🇯🇵日本 WS
+  - 新07 🇯🇵日本 WS
+  - 新08 🇯🇵日本 WS
+  - 新09 🇯🇵日本 WS
+  - 新10 🇯🇵日本 WS
+  - 新11 🇯🇵日本 WS
+  - 新12 🇯🇵日本 WS
+  - 新13 🇯🇵日本 WS
+  - 新14 🇯🇵日本 WS
+  - 新15 🇯🇵日本 WS
+  - 新16 🇯🇵日本 WS
+  - 新17 🇭🇰香港 Trojan
+  - 新18 🇯🇵日本 Trojan
+  - 新19 🇸🇬新加坡 Trojan
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: ♻️ 故障转移
+  type: fallback
+  proxies:
+  - 新01 🇯🇵日本 Reality
+  - 新02 🇯🇵日本 Reality
+  - 新03 🇰🇷韩国 Reality
+  - 新04 🇸🇬新加坡 Reality
+  - 新05 🇸🇬新加坡 Reality
+  - 新06 🇯🇵日本 WS
+  - 新07 🇯🇵日本 WS
+  - 新08 🇯🇵日本 WS
+  - 新09 🇯🇵日本 WS
+  - 新10 🇯🇵日本 WS
+  - 新11 🇯🇵日本 WS
+  - 新12 🇯🇵日本 WS
+  - 新13 🇯🇵日本 WS
+  - 新14 🇯🇵日本 WS
+  - 新15 🇯🇵日本 WS
+  - 新16 🇯🇵日本 WS
+  - 新17 🇭🇰香港 Trojan
+  - 新18 🇯🇵日本 Trojan
+  - 新19 🇸🇬新加坡 Trojan
+  - 新20 🇩🇪德国 Reality
+  - 新21 🇩🇪德国 Reality
+  - 新22 🇩🇪德国 Reality
+  - 新23 🇩🇪德国 Reality
+  - 新24 🇩🇪德国 Reality
+  - 新25 🇳🇱荷兰 Reality
+  - 新26 🇳🇱荷兰 Reality
+  - 新27 🇳🇱荷兰 Reality
+  - 新28 🇳🇱荷兰 Reality
+  - 新29 🇳🇱荷兰 Reality
+  - 新30 🇦🇺澳大利亚 Trojan
+  - 新31 🇦🇺澳大利亚 Trojan
+  - 新32 🇺🇸美国 Reality
+  - 新33 🌐其他 WS
+  - 旧备用-28 (vless reality)
+  - 旧备用-11 (vless reality)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 8000
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🌐 公共亚洲池
   type: url-test
   use:
   - radar-asia
+  - leida-asia
   url: http://www.gstatic.com/generate_204
   interval: 600
   timeout: 8000
@@ -75,12 +179,21 @@ proxy-groups:
   lazy: true
   max-failed-times: 3
   empty-fallback: REJECT
-- name: ♻️ 故障转移
-  type: fallback
-  proxies: *id001
+- name: 🚀 HY2测试
+  type: url-test
+  proxies:
+  - 新34 🇭🇰香港 HY2
+  - 新35 🇯🇵日本 HY2
+  - 新36 🇭🇰香港 HY2
+  - 新37 🇯🇵日本 HY2
+  - 新38 🇸🇬新加坡 HY2
+  - 新39 🇭🇰香港 HY2
+  - 新40 🇭🇰香港 HY2
+  - 新41 🇭🇰香港 HY2
   url: http://www.gstatic.com/generate_204
-  interval: 300
+  interval: 600
   timeout: 8000
+  tolerance: 50
   lazy: true
   max-failed-times: 3
   empty-fallback: REJECT
@@ -89,17 +202,13 @@ proxy-groups:
   proxies:
   - 🚀 节点选择
   - ⚡ 自动选择
-  - 高速主力-30 (vless reality)
-  - 高速备用-28 (vless reality)
-  - 高速备用-11 (vless reality)
+  - 🌏 亚洲优先
 - name: 🎬 流媒体
   type: select
   proxies:
   - ⚡ 自动选择
+  - 🌏 亚洲优先
   - 🚀 节点选择
-  - 高速主力-30 (vless reality)
-  - 高速备用-28 (vless reality)
-  - 高速备用-11 (vless reality)
 - name: 🇨🇳 国内直连
   type: select
   proxies:
@@ -125,22 +234,492 @@ rules:
 - DOMAIN-SUFFIX,cn,DIRECT
 - MATCH,🚀 节点选择
 proxies:
-- type: vless
-  name: 高速主力-30 (vless reality)
-  server: 5d0319t.nl7.h1clayd.click
+- name: 新01 🇯🇵日本 Reality
+  type: vless
+  server: 158.101.151.157
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
+  flow: xtls-rprx-vision
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
+  servername: www.microsoft.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+- name: 新02 🇯🇵日本 Reality
+  type: vless
+  server: 38.207.136.179
+  port: 443
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+- name: 新03 🇰🇷韩国 Reality
+  type: vless
+  server: 43.200.6.1
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+  network: tcp
+  tls: true
+  servername: dev.paris.spl.li
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  flow: xtls-rprx-vision
+- name: 新04 🇸🇬新加坡 Reality
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- name: 新05 🇸🇬新加坡 Reality
+  type: vless
+  server: 66.90.116.78
+  port: 443
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- name: 新06 🇯🇵日本 WS
+  type: vless
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新07 🇯🇵日本 WS
+  type: vless
+  server: 104.21.219.160
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新08 🇯🇵日本 WS
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新09 🇯🇵日本 WS
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新10 🇯🇵日本 WS
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新11 🇯🇵日本 WS
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新12 🇯🇵日本 WS
+  type: vless
+  server: 172.67.217.240
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新13 🇯🇵日本 WS
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新14 🇯🇵日本 WS
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新15 🇯🇵日本 WS
+  type: vless
+  server: 188.114.99.137
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新16 🇯🇵日本 WS
+  type: vless
+  server: 45.129.8.204
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新17 🇭🇰香港 Trojan
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+- name: 新18 🇯🇵日本 Trojan
+  type: trojan
+  server: 94.177.131.173
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: logical-kodiak.otter826.click
+  client-fingerprint: chrome
+- name: 新19 🇸🇬新加坡 Trojan
+  type: trojan
+  server: 45.135.228.80
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: faithful-lemming.otter826.click
+- name: 新20 🇩🇪德国 Reality
+  server: 109.66.98.63
+  port: 443
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: firefox
+- name: 新21 🇩🇪德国 Reality
+  server: 170.62.194.101
+  port: 443
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+- name: 新22 🇩🇪德国 Reality
+  server: 170.62.194.102
+  port: 443
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+- name: 新23 🇩🇪德国 Reality
+  server: 170.62.194.104
+  port: 443
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+- name: 新24 🇩🇪德国 Reality
+  server: 217.60.30.216
+  port: 443
+  type: vless
+  udp: true
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  tls: true
+  skip-cert-verify: true
+  network: xhttp
+  reality-opts:
+    public-key: itwNAQkP0QD5oShKeR8LDWG7mVWU4ncOHrPG6tfaxns
+    short-id: 9d05fddce9180777
+  servername: zaermkrqrd.blog-forme.ru
+  client-fingerprint: firefox
+- name: 新25 🇳🇱荷兰 Reality
+  server: 109.66.98.46
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: grpc
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: 新26 🇳🇱荷兰 Reality
+  server: 164.5.225.144
+  port: 443
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+- name: 新27 🇳🇱荷兰 Reality
+  server: 185.113.10.135
+  port: 443
+  type: vless
+  udp: true
+  uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
+    short-id: '58'
+  servername: youtubekids.com
+  client-fingerprint: chrome
+- name: 新28 🇳🇱荷兰 Reality
+  server: 212.2.39.52
+  port: 443
+  type: vless
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 新29 🇳🇱荷兰 Reality
+  server: 82.24.145.158
+  port: 443
+  type: vless
+  udp: true
+  uuid: 453ef2b3-5348-4214-8aed-4d684635b1fc
+  tls: true
+  skip-cert-verify: true
+  network: xhttp
+  reality-opts:
+    public-key: _nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8
+    short-id: eaf16e75feabc584
+  servername: ad70fbx.nl4.garnetvale.icu
+  client-fingerprint: firefox
+- name: 新30 🇦🇺澳大利亚 Trojan
+  type: trojan
+  server: 87.121.33.206
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: inviting-serval.otter826.click
+  client-fingerprint: chrome
+- name: 新31 🇦🇺澳大利亚 Trojan
+  type: trojan
+  server: liked-doe.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: liked-doe.otter826.click
+  skip-cert-verify: true
+- name: 新32 🇺🇸美国 Reality
+  type: vless
+  server: 143.246.204.21
+  port: 443
+  uuid: 0f11b72f-1af1-4f0a-b992-87a8241d9213
+  udp: true
+  network: xhttp
+  tls: true
+  servername: packages.gitlab.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: YEyZf6GvVcUG2VJnxyWOJQd8_ORz0n8Tw8Hs417OPxo
+    short-id: 5b524cdb28b6824a
+- name: 新33 🌐其他 WS
+  type: vless
+  server: 104.19.164.155
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 新34 🇭🇰香港 HY2
+  type: hysteria2
+  server: 202.146.222.89
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 新35 🇯🇵日本 HY2
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  sni: bing.com
+  skip-cert-verify: true
+- name: 新36 🇭🇰香港 HY2
+  type: hysteria2
+  server: 24.233.8.109
+  port: 443
+  password: 8294f130408299df8cab08c80bf6f819
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: c8827ab99e316c5bd414e21afa915ddf
+- name: 新37 🇯🇵日本 HY2
+  type: hysteria2
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: 新38 🇸🇬新加坡 HY2
+  type: hysteria2
+  server: 13.212.215.138
+  port: 443
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 新39 🇭🇰香港 HY2
+  type: hysteria2
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 新40 🇭🇰香港 HY2
+  type: hysteria2
+  server: 202.146.222.54
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 新41 🇭🇰香港 HY2
+  type: hysteria2
+  server: 192.253.229.199
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
 - type: vless
-  name: 高速备用-28 (vless reality)
+  name: 旧备用-28 (vless reality)
   server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
@@ -154,7 +733,7 @@ proxies:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
 - type: vless
-  name: 高速备用-11 (vless reality)
+  name: 旧备用-11 (vless reality)
   server: 212.2.39.52
   port: 443
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
@@ -173,7 +752,19 @@ proxy-providers:
     url: https://radarhub.top/clash.yaml
     interval: 21600
     path: ./providers/radar-asia.yaml
-    filter: (?i)Hong Kong|Japan|Singapore|Taiwan|South Korea
+    filter: (?i)Hong Kong|Japan|Singapore|Taiwan|South Korea|香港|日本|新加坡|台湾|韩国
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 600
+      timeout: 8000
+      lazy: true
+  leida-asia:
+    type: http
+    url: https://leidahub.top/clash.yaml
+    interval: 21600
+    path: ./providers/leida-asia.yaml
+    filter: (?i)Hong Kong|Japan|Singapore|Taiwan|South Korea|香港|日本|新加坡|台湾|韩国
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
