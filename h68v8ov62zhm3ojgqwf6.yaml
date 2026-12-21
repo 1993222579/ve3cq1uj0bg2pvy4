@@ -35,6 +35,7 @@ proxy-groups:
   - 新28 🇳🇱荷兰 Reality
   - ♻️ 故障转移
   - 🌏 亚洲优先
+  - 🌏 亚洲新测
   - 📋 全部新节点
   - 🌐 公共亚洲池
   - ✨ 公共精选池
@@ -78,6 +79,52 @@ proxy-groups:
   - 新19 🇸🇬新加坡 Trojan
   url: http://www.gstatic.com/generate_204
   interval: 300
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🌏 亚洲新测
+  type: url-test
+  proxies:
+  - 亚01 🇭🇰香港 AnyTLS
+  - 亚02 🇭🇰香港 AnyTLS
+  - 亚03 🇭🇰香港 AnyTLS
+  - 亚04 🇭🇰香港 WS
+  - 亚05 🇭🇰香港 WS
+  - 亚06 🇭🇰香港 WS
+  - 亚07 🇭🇰香港 WS
+  - 亚08 🇭🇰香港 WS
+  - 亚09 🇭🇰香港 WS
+  - 亚10 🇯🇵日本 Reality
+  - 亚11 🇯🇵日本 Reality
+  - 亚12 🇯🇵日本 WS
+  - 亚13 🇯🇵日本 WS
+  - 亚14 🇯🇵日本 WS
+  - 亚15 🇯🇵日本 HY2
+  - 亚16 🇸🇬新加坡 WS
+  - 亚17 🇸🇬新加坡 WS
+  - 亚18 🇸🇬新加坡 WS
+  - 亚19 🇸🇬新加坡 WS
+  - 亚20 🇸🇬新加坡 WS
+  - 亚21 🇸🇬新加坡 WS
+  - 亚22 🇸🇬新加坡 WS
+  - 亚23 🇸🇬新加坡 WS
+  - 亚24 🇸🇬新加坡 WS
+  - 亚25 🇸🇬新加坡 WS
+  - 亚26 🇸🇬新加坡 WS
+  - 亚27 🇸🇬新加坡 WS
+  - 亚28 🇸🇬新加坡 WS
+  - 亚29 🇸🇬新加坡 WS
+  - 亚30 🇸🇬新加坡 WS
+  - 亚31 🇸🇬新加坡 WS
+  - 亚32 🇸🇬新加坡 WS
+  - 亚33 🇸🇬新加坡 WS
+  - 亚34 🇸🇬新加坡 WS
+  - 亚35 🇸🇬新加坡 WS
+  - 亚36 🇸🇬新加坡 WS
+  url: http://www.gstatic.com/generate_204
+  interval: 600
   timeout: 8000
   tolerance: 50
   lazy: true
@@ -145,6 +192,7 @@ proxy-groups:
   use:
   - radar-asia
   - leida-asia
+  - clashfree-asia
   url: http://www.gstatic.com/generate_204
   interval: 600
   timeout: 8000
@@ -800,6 +848,522 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
+- name: 亚01 🇭🇰香港 AnyTLS
+  type: anytls
+  server: 56481.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: anytls
+  name: 亚02 🇭🇰香港 AnyTLS
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: anytls
+  name: 亚03 🇭🇰香港 AnyTLS
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+- name: 亚04 🇭🇰香港 WS
+  type: vless
+  server: 172.66.137.96
+  port: 443
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  udp: true
+  tls: true
+  servername: pmpmppm.pages.dev
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pmpmppm.pages.dev
+- name: 亚05 🇭🇰香港 WS
+  type: vless
+  server: 185.193.29.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- type: vless
+  name: 亚06 🇭🇰香港 WS
+  server: 91.193.58.93
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 亚07 🇭🇰香港 WS
+  server: 91.193.58.195
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 亚08 🇭🇰香港 WS
+  server: 91.193.58.141
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 亚09 🇭🇰香港 WS
+  server: 91.193.58.117
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 亚10 🇯🇵日本 Reality
+  server: 2.27.27.64
+  port: 443
+  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: jp.musicwave.net
+  sni: jp.musicwave.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
+    short-id: 825d392c67e4
+- type: vless
+  name: 亚11 🇯🇵日本 Reality
+  server: 64.176.62.54
+  port: 443
+  uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.amazon.com
+  sni: www.amazon.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
+    short-id: '39'
+- type: vless
+  name: 亚12 🇯🇵日本 WS
+  server: 89.125.244.28
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  servername: notls.lukongtou.eu.org
+  sni: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- type: vless
+  name: 亚13 🇯🇵日本 WS
+  server: 154.197.88.253
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  servername: notls.lukongtou.eu.org
+  sni: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- type: vless
+  name: 亚14 🇯🇵日本 WS
+  server: 172.67.232.109
+  port: 443
+  uuid: 50c8d28c-bf5b-4c25-ae75-27cd4b40a92c
+  udp: true
+  tls: true
+  servername: cfapex-tvbs747.pages.dev
+  sni: cfapex-tvbs747.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: cfapex-tvbs747.pages.dev
+- name: 亚15 🇯🇵日本 HY2
+  type: hysteria2
+  server: 8.211.175.236
+  port: 8443
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  skip-cert-verify: true
+- name: 亚16 🇸🇬新加坡 WS
+  type: vless
+  server: 8.35.211.73
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /resource
+    headers:
+      Host: d39333476.pages.dev
+- name: 亚17 🇸🇬新加坡 WS
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+- name: 亚18 🇸🇬新加坡 WS
+  type: vless
+  server: 162.159.158.123
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: 亚19 🇸🇬新加坡 WS
+  type: vless
+  server: 104.19.50.28
+  port: 443
+  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
+  udp: true
+  tls: true
+  servername: vpn-1fj.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn-1fj.pages.dev
+- name: 亚20 🇸🇬新加坡 WS
+  type: vless
+  server: 104.17.148.111
+  port: 2053
+  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
+  udp: true
+  tls: true
+  servername: vpn-1fj.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn-1fj.pages.dev
+- name: 亚21 🇸🇬新加坡 WS
+  type: vless
+  server: saas.sin.fan
+  port: 2053
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: vp21.1145678.xyz
+  client-fingerprint: android
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /items/downloads
+    headers:
+      Host: vp21.1145678.xyz
+- name: 亚22 🇸🇬新加坡 WS
+  type: vless
+  server: 172.66.47.45
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  servername: wk1.f1w.de5.net
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: wk1.f1w.de5.net
+- name: 亚23 🇸🇬新加坡 WS
+  type: vless
+  server: 104.19.147.178
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: mohammadhoseini4532.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: mohammadhoseini4532.pages.dev
+- name: 亚24 🇸🇬新加坡 WS
+  type: vless
+  server: 172.66.44.133
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  udp: true
+  tls: true
+  servername: web-tomcat.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
+- name: 亚25 🇸🇬新加坡 WS
+  type: vless
+  server: cf.090227.xyz
+  port: 443
+  uuid: 3de5a94c-aadc-4e40-ba1a-7d4b6545f8a3
+  udp: true
+  tls: true
+  servername: oooyo.bi8bo.cyou
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: oooyo.bi8bo.cyou
+- name: 亚26 🇸🇬新加坡 WS
+  type: vless
+  server: 104.19.44.174
+  port: 2083
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  udp: true
+  tls: true
+  servername: go.iranfree.de5.net
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: go.iranfree.de5.net
+- name: 亚27 🇸🇬新加坡 WS
+  type: vless
+  server: 8.39.125.124
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: alireza48596.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alireza48596.pages.dev
+- name: 亚28 🇸🇬新加坡 WS
+  type: vless
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: rezanoori4295.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- name: 亚29 🇸🇬新加坡 WS
+  type: vless
+  server: 172.66.0.118
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: v1n3.11676767.xyz
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /%2Fpicture%2Flessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: 亚30 🇸🇬新加坡 WS
+  type: vless
+  server: 162.159.152.58
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: 亚31 🇸🇬新加坡 WS
+  type: vless
+  server: 104.17.0.5
+  port: 443
+  uuid: f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc
+  udp: true
+  tls: true
+  servername: ssj-wkg.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ssj-wkg.pages.dev
+- name: 亚32 🇸🇬新加坡 WS
+  type: vless
+  server: 162.159.130.234
+  port: 2096
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: vp8.1145678.xyz
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /p
+    headers:
+      Host: vp8.1145678.xyz
+- name: 亚33 🇸🇬新加坡 WS
+  type: vless
+  server: 172.67.163.79
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ahmad99hoseini.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ahmad99hoseini.pages.dev
+- name: 亚34 🇸🇬新加坡 WS
+  type: vless
+  server: 104.16.144.104
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ahmad99hoseini.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ahmad99hoseini.pages.dev
+- type: vless
+  name: 亚35 🇸🇬新加坡 WS
+  server: 103.25.202.102
+  port: 443
+  uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
+  udp: true
+  tls: true
+  servername: asia.csmaster.site
+  sni: asia.csmaster.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: asia.csmaster.site
+- type: vless
+  name: 亚36 🇸🇬新加坡 WS
+  server: 104.21.28.176
+  port: 443
+  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Singapore1
+    headers:
+      Host: sg.lovehk.xyz
 proxy-providers:
   radar-asia:
     type: http
@@ -830,6 +1394,18 @@ proxy-providers:
     url: https://jiedianshouce.com/free-nodes/latest.yaml
     interval: 21600
     path: ./providers/jiedian.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 600
+      timeout: 8000
+      lazy: true
+  clashfree-asia:
+    type: http
+    url: https://clashfree.cc/sub/clash.yaml
+    interval: 21600
+    path: ./providers/clashfree-asia.yaml
+    filter: (?i)Hong Kong|Japan|Singapore|Taiwan|South Korea|香港|日本|新加坡|台湾|韩国
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
