@@ -33,6 +33,7 @@ proxy-groups:
   proxies:
   - ⚡ 自动选择
   - 新28 🇳🇱荷兰 Reality
+  - 🔍 类30测试
   - ♻️ 故障转移
   - 🌏 亚洲优先
   - 🌏 亚洲新测
@@ -50,6 +51,40 @@ proxy-groups:
   - 新25 🇳🇱荷兰 Reality
   url: http://www.gstatic.com/generate_204
   interval: 300
+  timeout: 8000
+  tolerance: 50
+  lazy: true
+  max-failed-times: 3
+  empty-fallback: REJECT
+- name: 🔍 类30测试
+  type: url-test
+  proxies:
+  - 类01 🇪🇸ES西班牙 Reality
+  - 类02 🇮🇱IL以色列 Reality
+  - 类03 🇳🇱NL荷兰 Reality
+  - 类04 🇺🇸US美国 Reality
+  - 类05 DE【高速节点：https://tt.vg/vip】11 Reality
+  - 类06 GE格鲁吉亚(mibei77.com 米贝节点分享) Reality
+  - 类07 NL荷兰(mibei77.com 米贝节点分享) (4) Reality
+  - 类08 RU俄罗斯(mibei77.com 米贝节点分享) Reality
+  - 类09 TR土耳其(mibei77.com 米贝节点分享) Reality
+  - 类10 vless-1929914559 Reality
+  - 类11 ❓未知 Reality
+  - 类12 ❓未知 Reality
+  - 类13 ❓未知 Reality
+  - 类14 ❓未知 Reality
+  - 类15 ❓未知 Reality
+  - 类16 ❓未知 Reality
+  - 类17 🇧🇷巴西 Reality
+  - 类18 🇨🇭CH瑞士 Reality
+  - 类19 🇨🇭CH瑞士 Reality
+  - 类20 🇨🇭CH瑞士 Reality
+  - 类21 🇩🇪DE德国 Reality
+  - 类22 🇩🇪德國 Reality
+  - 类23 🇩🇪德國 Reality
+  - 类24 🇪🇪EE爱沙尼亚 Reality
+  url: http://www.gstatic.com/generate_204
+  interval: 600
   timeout: 8000
   tolerance: 50
   lazy: true
@@ -1364,6 +1399,377 @@ proxies:
     path: /Singapore1
     headers:
       Host: sg.lovehk.xyz
+- type: vless
+  name: 类01 🇪🇸ES西班牙 Reality
+  server: 196.196.148.90
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 7aa271t.es9.h1clayd.click
+  sni: 7aa271t.es9.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+- type: vless
+  name: 类02 🇮🇱IL以色列 Reality
+  server: 136.148.208.221
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 8a2e72t.nl20.h1clayd.shop
+  sni: 8a2e72t.nl20.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: 8d0d0679f42ffd98
+- type: vless
+  name: 类03 🇳🇱NL荷兰 Reality
+  server: 196.245.52.183
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: e60833x.nl7.h1clayd.click
+  sni: e60833x.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  network: xhttp
+  xhttp-opts:
+    path: /d20896a4ce30
+    mode: auto
+- type: vless
+  name: 类04 🇺🇸US美国 Reality
+  server: 196.245.52.188
+  port: 443
+  uuid: 747db87a-0cf6-4ea7-ae6b-3293afe2cef6
+  udp: true
+  tls: true
+  servername: 62981et.us11.h1clayd.click
+  sni: 62981et.us11.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UTK3fM9wiII4uIcBYUYJwppN1HezxBPhxPfIxDHZqj4
+    short-id: ce43937e79bc30f0
+- name: 类05 DE【高速节点：https://tt.vg/vip】11 Reality
+  type: vless
+  server: 2.26.251.236
+  port: 443
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+  udp: true
+  network: tcp
+  tls: true
+  servername: mental-deprivation.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
+  flow: xtls-rprx-vision
+- type: vless
+  name: 类06 GE格鲁吉亚(mibei77.com 米贝节点分享) Reality
+  server: 185.143.178.113
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cdn.external.exit78.eclipsecore.is
+  sni: cdn.external.exit78.eclipsecore.is
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+    short-id: f9fa6cd4cd545ba9
+- type: vless
+  name: 类07 NL荷兰(mibei77.com 米贝节点分享) (4) Reality
+  server: 146.103.105.32
+  port: 8443
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: docs.blog-forme.ru
+  sni: docs.blog-forme.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
+    short-id: fb3a5f2d4ca346ed
+- name: 类08 RU俄罗斯(mibei77.com 米贝节点分享) Reality
+  type: vless
+  server: srv21.buddygpt.ru
+  port: 443
+  uuid: 0f11b72f-1af1-4f0a-b992-87a8241d9213
+  udp: true
+  network: xhttp
+  tls: true
+  servername: packages.gitlab.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: YEyZf6GvVcUG2VJnxyWOJQd8_ORz0n8Tw8Hs417OPxo
+    short-id: 5b524cdb28b6824a
+- type: vless
+  name: 类09 TR土耳其(mibei77.com 米贝节点分享) Reality
+  server: 5.104.74.56
+  port: 8443
+  uuid: 41ec94ff-d613-43e7-8dbd-ecafa037e74a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: forum-nl3-p1.ovchinkasp.ru
+  sni: forum-nl3-p1.ovchinkasp.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk
+    short-id: 6ae2164ee00388c7
+- name: 类10 vless-1929914559 Reality
+  type: vless
+  server: 172.237.88.103
+  port: 443
+  uuid: efd11a89-7506-44ce-95b6-6654859f155b
+  udp: true
+  network: tcp
+  tls: true
+  servername: zoom.us
+  client-fingerprint: random
+  reality-opts:
+    public-key: EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI
+    short-id: 5a42dbd7e26a0415
+  flow: xtls-rprx-vision
+- type: vless
+  name: 类11 ❓未知 Reality
+  server: 201.4.73.21
+  port: 443
+  uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: granite-orchard.cdn.cachefleet.com
+  sni: granite-orchard.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
+    short-id: 8691df964f0bebcb
+- type: vless
+  name: 类12 ❓未知 Reality
+  server: edge-d6d4b0609348.eu-cdn391.com
+  port: 443
+  uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
+  udp: true
+  tls: true
+  servername: edge-d6d4b0609348.eu-cdn391.com
+  sni: edge-d6d4b0609348.eu-cdn391.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aDqvXSCQ_psc3zy9P_5sfy4bVXMVZsyUEIiyTgq-OlA
+    short-id: 1a083bf915dd9164
+  network: xhttp
+  xhttp-opts:
+    path: /workspace/52eac742269e976f
+    host: edge-d6d4b0609348.eu-cdn391.com
+    mode: stream-one
+- type: vless
+  name: 类13 ❓未知 Reality
+  server: 80.96.108.29
+  port: 8443
+  uuid: 11512726-b692-406f-ab49-7b28f44a8294
+  udp: true
+  tls: true
+  servername: md.gorobsub.com
+  sni: md.gorobsub.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: _LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg
+  network: xhttp
+  xhttp-opts:
+    path: /ae1b809ceb77
+    mode: auto
+- type: vless
+  name: 类14 ❓未知 Reality
+  server: 201.58.134.155
+  port: 443
+  uuid: 1ab3c7c3-e1cf-4a20-bd19-ea9041e5518b
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: mena-images.shop.samsung.com
+  sni: mena-images.shop.samsung.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: A97fxYOlZFXzk9At5tXIU9PuCdvF42o0JQdovTq0wi8
+    short-id: 2958ac91fd7d96
+- type: vless
+  name: 类15 ❓未知 Reality
+  server: 185.14.29.29
+  port: 443
+  uuid: 6b1607f1-3a08-4681-8abd-83663a8155e7
+  udp: true
+  tls: true
+  servername: static.gcore.pro
+  sni: static.gcore.pro
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bPxKgZHO13GJGKjbHz0BVnsw8UIcOjz2yz8VCgGv5BI
+    short-id: 6fce2d08
+  network: xhttp
+  xhttp-opts:
+    path: /js/libs
+    host: static.gcore.pro
+    mode: auto
+- type: vless
+  name: 类16 ❓未知 Reality
+  server: 45.192.12.92
+  port: 443
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: nltimes.nl
+  sni: nltimes.nl
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: aUOP5gJGQ1QFhdZuREZ8yosfPavFiJ6f_EySIBZ2WCE
+- type: vless
+  name: 类17 🇧🇷巴西 Reality
+  server: 45.192.2.51
+  port: 443
+  uuid: 52f0f0ee-bc74-4757-8e1c-51e334233b4d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: yandex.net
+  sni: yandex.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1oUeBtHH4DskTM_jCh-6enWRkFMDX9l1OU5kWYl4kxA
+    short-id: 364994a6f61fc955
+- type: vless
+  name: 类18 🇨🇭CH瑞士 Reality
+  server: 45.195.137.219
+  port: 8443
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: storage.yandex.net
+  sni: storage.yandex.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+- type: vless
+  name: 类19 🇨🇭CH瑞士 Reality
+  server: 45.195.137.119
+  port: 8443
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: storage.yandex.net
+  sni: storage.yandex.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+- type: vless
+  name: 类20 🇨🇭CH瑞士 Reality
+  server: 45.195.137.109
+  port: 8443
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: storage.yandex.net
+  sni: storage.yandex.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+- type: vless
+  name: 类21 🇩🇪DE德国 Reality
+  server: 217.60.68.196
+  port: 443
+  uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: eu-central.cendora.ru
+  sni: eu-central.cendora.ru
+  skip-cert-verify: false
+  client-fingerprint: qq
+  reality-opts:
+    public-key: b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI
+    short-id: 00bca5982f82d083
+- type: vless
+  name: 类22 🇩🇪德國 Reality
+  server: 170.168.97.3
+  port: 443
+  uuid: 5e243126-4a2a-84b6-782a-73b14797fb5f
+  udp: true
+  tls: true
+  servername: download.nvidia.com
+  sni: download.nvidia.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: D2SXHZRRYM0WcFChGWd57XB-U73aIsGfMpe2-Gq5XSs
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- type: vless
+  name: 类23 🇩🇪德國 Reality
+  server: 88.218.44.4
+  port: 443
+  uuid: 7c74b0e4-f132-5583-4692-622a7d6b71a4
+  udp: true
+  tls: true
+  servername: download.nvidia.com
+  sni: download.nvidia.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EG3y7UktGRlzSZZ2oXT_YaO2gVP4ca3Xe6AQ0u9A5DQ
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- type: vless
+  name: 类24 🇪🇪EE爱沙尼亚 Reality
+  server: fr5.wizard.select
+  port: 443
+  uuid: 2acc3742-c568-11f1-9902-a337233c6cda
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: fr5.wizard.select
+  sni: fr5.wizard.select
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
+    short-id: 984f
 proxy-providers:
   radar-asia:
     type: http
